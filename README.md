@@ -1,4 +1,4 @@
-# AI-Predictive-MaintenanceAI-Based Predictive Maintenance System for Industrial Equipment 
+# AI-Based Predictive Maintenance System for Industrial Equipment 
 
 Project Overview 
 
