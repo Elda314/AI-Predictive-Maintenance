@@ -2,7 +2,9 @@
 
 Project Overview 
 
-This project develops an AI-based predictive maintenance application that uses machine learning to identify potential industrial equipment failures. 
+This project develops an AI-based predictive maintenance application that uses machine learning to identify potential industrial equipment failures.
+
+The current implemetation uses simulated operating measurements associated with an industrail milling machine and serves as proff of concept for machine failure prediction.
 
 The application analyzes equipment sensor measurements and generates failure predictions using a trained Random Forest classifier. An interactive Gradio interface allows users to enter operating conditions and receive a model-generated failure of probability and classification. 
 
