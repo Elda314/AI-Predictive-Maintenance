@@ -64,9 +64,13 @@ demo = gr.Interface(
 
     inputs=[
         gr.Dropdown(
-            ["L", "M", "H"],
+            choices=[
+                ("Low Quality (L)", "L"),
+                ("Medium Quality (M)", "M"),
+                ("High Quality (H)", "H")
+            ],
             value="M",
-            label="Machine Type"
+            label="Product Quality Category"
         ),
         gr.Number(value=298.0, label="Air Temperature (K)"),
         gr.Number(value=308.0, label="Process Temperature (K)"),
